@@ -2,7 +2,7 @@
 
 Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Yazılım geliştirme, web teknolojileri ve veri bilimi ile yakından ilgileniyor, kendimi bu alanlarda sürekli geliştirmeye çalışıyorum.
 
-## 🚀 Hakkımda
+## ✨ Hakkımda
 - 💻 Şu sıralar Python, C++ ve modern web dillerini (HTML/CSS/JS) kullanarak projeler geliştiriyorum.
 - 🛠️ Linux ortamında çalışmayı, VirtualBox üzerinde lab çalışmaları yapmayı ve Git/GitHub ile sürüm kontrolü yönetimini seviyorum.
 - 🎯 Hedefim, veri bilimi ve yapay zeka alanlarında derinleşerek sektörde güçlü projeler üretmek.
@@ -22,10 +22,6 @@ Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Yazılım geliştirme, web 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 
-## 📈 GitHub İstatistiklerim
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=gizemtoma&show_icons=true&theme=radial" alt="GitHub Stats" />
-</p>
 
 ## 📫 Bana Ulaşın
 - LinkedIn: www.linkedin.com/in/gizem-toma
